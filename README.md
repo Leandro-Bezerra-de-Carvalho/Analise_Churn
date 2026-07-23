@@ -2,6 +2,7 @@
 <p align="center">
   <img src="assets/dashboard.png" width="900" style="border-radius:10px;">
 </p>
+
 > Projeto de **Análise Exploratória de Dados (EDA)** desenvolvido para identificar os principais fatores relacionados ao **cancelamento de clientes (Customer Churn)** em uma instituição financeira.
 
 ## 🎯 Objetivo
